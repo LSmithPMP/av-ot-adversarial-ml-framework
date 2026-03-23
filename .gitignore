@@ -1,0 +1,54 @@
+# Environment
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data — never commit raw datasets
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.h5
+*.pkl
+
+# Models — large files go to HuggingFace or cloud storage
+models/weights/
+*.pt
+*.pth
+*.onnx
+*.pb
+
+# Simulation outputs — large files
+simulations/outputs/
+results/raw/
+*.log
+*.bag
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# IRB & sensitive documents — never commit
+docs/irb/private/
+docs/interviews/raw/
